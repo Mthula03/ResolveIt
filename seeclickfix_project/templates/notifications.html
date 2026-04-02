@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h4>Notifications</h4>
+
+<div class="card shadow">
+    <div class="card-body">
+
+        {% for note in notifications %}
+            <div class="alert alert-info">
+                {{ note }}
+            </div>
+        {% endfor %}
+
+    </div>
+</div>
+
+{% endblock %}
